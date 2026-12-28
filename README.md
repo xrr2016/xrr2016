@@ -12,7 +12,7 @@
 
 <sub>Languages</sub>
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,rust)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,rust,go)](https://skillicons.dev)
 
 <br/>
 
